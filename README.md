@@ -198,3 +198,6 @@ endmodule
 
 테스트벤치 결과
 ---
+결과(error값) 확인을 위해서 run -all로 돌리고 결과 제대로 나옴<br>
+<img width="966" height="409" alt="image" src="https://github.com/user-attachments/assets/42580947-5d21-4af4-a152-b763c1b8276f" />
+
